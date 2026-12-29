@@ -1,0 +1,14 @@
+# File hasil kompilasi
+bantuin
+
+# Folder backup pengujian
+backup-pengujian/
+
+# File data lokal aplikasi
+kampanye.txt
+antrean.txt
+donasi.txt
+nomor_transaksi.txt
+
+# File sistem
+.DS_Store
